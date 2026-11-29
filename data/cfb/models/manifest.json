@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sport": "college_football",
-  "created_at": "2026-11-23T22:59:04.167421+00:00",
+  "created_at": "2026-11-29T14:34:17.732639+00:00",
   "prediction_season": 2026,
   "training_seasons": [
     2018,
@@ -14,7 +14,7 @@
     2025,
     2026
   ],
-  "data_cutoff": "2026-11-23T22:58:43.421421+00:00",
+  "data_cutoff": "2026-11-29T14:33:47.097245+00:00",
   "selected_configurations": {
     "margin": "elo_form_advanced_preseason",
     "total": "elo_form_advanced"
@@ -25,7 +25,7 @@
     "talent_teams": 138,
     "recruiting_teams": 138,
     "portal_records": 4484,
-    "completed_games": 822
+    "completed_games": 891
   },
   "benchmark_sha256": "5763b54e5921d7558a771436fa2835aa1483a3d8c2f43f1166953b98f1999883",
   "git_commit": null,
@@ -84,32 +84,32 @@
         "away_recruiting_points_z",
         "away_portal_net_rating_z"
       ],
-      "residual_std": 16.34263407467569,
+      "residual_std": 16.32841644313129,
       "metrics": {
         "ridge_alpha": 50.0,
-        "training_rows": 6400.0,
-        "oof_rows": 5165.0,
-        "mae": 12.940762663043822,
-        "rmse": 16.343675769455327,
-        "bias": 0.2928464938811456,
-        "residual_std": 16.34263407467569,
+        "training_rows": 6469.0,
+        "oof_rows": 5234.0,
+        "mae": 12.919078214484657,
+        "rmse": 16.329175720795543,
+        "bias": 0.27520110797790687,
+        "residual_std": 16.32841644313129,
         "prequential_evaluation": 1.0,
         "latest_holdout_season": 2026.0,
-        "latest_holdout_rows": 695.0,
-        "latest_holdout_mae": 12.741453509630489,
-        "uncertainty_oof_rows": 5117.0,
-        "interval_80_coverage": 0.8035958569474302,
-        "interval_80_mean_width": 41.854340555798075,
-        "pinball_p10": 2.9251195762968334,
-        "pinball_p90": 2.864480318934428,
-        "winner_oof_rows": 5117.0,
-        "winner_brier": 0.1868707400529181,
-        "winner_log_loss": 0.5513535018800598,
-        "winner_calibration_error": 0.019642856971692255
+        "latest_holdout_rows": 764.0,
+        "latest_holdout_mae": 12.610898441341034,
+        "uncertainty_oof_rows": 5186.0,
+        "interval_80_coverage": 0.8037022753567297,
+        "interval_80_mean_width": 41.85480755120963,
+        "pinball_p10": 2.925299080123641,
+        "pinball_p90": 2.86313951744253,
+        "winner_oof_rows": 5186.0,
+        "winner_brier": 0.1869457213911685,
+        "winner_log_loss": 0.5516662460637418,
+        "winner_calibration_error": 0.01943710475068631
       },
       "file": {
-        "path": "v1_margin_1134a48b8edb4165ad8a65a76464c4b6.joblib",
-        "sha256": "0a5c9559b0a1dd3fdc4ea3325cfafb768b72408d097082f46042bc990d5fa4da"
+        "path": "v1_margin_ae9e47f720ae4ab2b2c42b921e5be9b7.joblib",
+        "sha256": "45e5479595700245f75061210a0bb4762ca4af416f7ae33d35a15eb5db472f1a"
       }
     },
     "total": {
@@ -148,28 +148,28 @@
         "away_off_explosiveness_l6",
         "away_def_explosiveness_l6"
       ],
-      "residual_std": 16.388800461962678,
+      "residual_std": 16.36878685695421,
       "metrics": {
         "ridge_alpha": 50.0,
-        "training_rows": 6400.0,
-        "oof_rows": 5165.0,
-        "mae": 13.053011214024906,
-        "rmse": 16.393424614075904,
-        "bias": 0.4512122225969133,
-        "residual_std": 16.388800461962678,
+        "training_rows": 6469.0,
+        "oof_rows": 5234.0,
+        "mae": 13.04134349208302,
+        "rmse": 16.37321497841332,
+        "bias": 0.44291898534225216,
+        "residual_std": 16.36878685695421,
         "prequential_evaluation": 1.0,
         "latest_holdout_season": 2026.0,
-        "latest_holdout_rows": 695.0,
-        "latest_holdout_mae": 12.784747202606741,
-        "uncertainty_oof_rows": 5117.0,
-        "interval_80_coverage": 0.8063318350596053,
-        "interval_80_mean_width": 43.06594351303304,
-        "pinball_p10": 2.6791305363407325,
-        "pinball_p90": 3.056026990074901
+        "latest_holdout_rows": 764.0,
+        "latest_holdout_mae": 12.72904217661723,
+        "uncertainty_oof_rows": 5186.0,
+        "interval_80_coverage": 0.8069803316621674,
+        "interval_80_mean_width": 43.05186450384365,
+        "pinball_p10": 2.677121609097428,
+        "pinball_p90": 3.0491648244051626
       },
       "file": {
-        "path": "v1_total_1134a48b8edb4165ad8a65a76464c4b6.joblib",
-        "sha256": "1c330f31053df7c01556f35865dc540a5871d639f4e30d3c7b01dd44e3a6e56e"
+        "path": "v1_total_ae9e47f720ae4ab2b2c42b921e5be9b7.joblib",
+        "sha256": "70110d8b3bb71a81365678a0c0fb9b59193c2e3d6061e6e45d5107ca7dd5f5ff"
       }
     }
   }

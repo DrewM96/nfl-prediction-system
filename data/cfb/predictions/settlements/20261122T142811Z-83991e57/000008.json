@@ -1,0 +1,92 @@
+{
+  "run_id": "20261122T142811Z-83991e57",
+  "revision": 8,
+  "scored_at": "2026-11-29T14:34:11.137956+00:00",
+  "source": "CollegeFootballData games",
+  "results": [
+    {
+      "game_id": "401860926",
+      "status": "final",
+      "actual_home_margin": -21.0,
+      "actual_total": 77.0
+    },
+    {
+      "game_id": "401856877",
+      "status": "final",
+      "actual_home_margin": 2.0,
+      "actual_total": 96.0
+    },
+    {
+      "game_id": "401860929",
+      "status": "final",
+      "actual_home_margin": 6.0,
+      "actual_total": 34.0
+    },
+    {
+      "game_id": "401856765",
+      "status": "final",
+      "actual_home_margin": -14.0,
+      "actual_total": 38.0
+    },
+    {
+      "game_id": "401858538",
+      "status": "final",
+      "actual_home_margin": 27.0,
+      "actual_total": 55.0
+    },
+    {
+      "game_id": "401856757",
+      "status": "final",
+      "actual_home_margin": -7.0,
+      "actual_total": 53.0
+    },
+    {
+      "game_id": "401858315",
+      "status": "final",
+      "actual_home_margin": 24.0,
+      "actual_total": 58.0
+    },
+    {
+      "game_id": "401858541",
+      "status": "final",
+      "actual_home_margin": -6.0,
+      "actual_total": 60.0
+    },
+    {
+      "game_id": "401856873",
+      "status": "final",
+      "actual_home_margin": 21.0,
+      "actual_total": 63.0
+    },
+    {
+      "game_id": "401864548",
+      "status": "final",
+      "actual_home_margin": 20.0,
+      "actual_total": 48.0
+    },
+    {
+      "game_id": "401856874",
+      "status": "final",
+      "actual_home_margin": 3.0,
+      "actual_total": 57.0
+    },
+    {
+      "game_id": "401860928",
+      "status": "final",
+      "actual_home_margin": 6.0,
+      "actual_total": 68.0
+    },
+    {
+      "game_id": "401860927",
+      "status": "final",
+      "actual_home_margin": -28.0,
+      "actual_total": 48.0
+    },
+    {
+      "game_id": "401864547",
+      "status": "final",
+      "actual_home_margin": 3.0,
+      "actual_total": 29.0
+    }
+  ]
+}
