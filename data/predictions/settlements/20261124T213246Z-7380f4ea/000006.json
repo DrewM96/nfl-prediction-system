@@ -1,0 +1,14 @@
+{
+  "run_id": "20261124T213246Z-7380f4ea",
+  "revision": 6,
+  "scored_at": "2026-12-02T10:48:07.915847+00:00",
+  "source": "nflverse schedules",
+  "results": [
+    {
+      "game_id": "2026_12_CAR_TB",
+      "status": "final",
+      "actual_home_margin": -18.0,
+      "actual_total": 58.0
+    }
+  ]
+}
