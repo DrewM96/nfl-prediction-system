@@ -1566,26 +1566,26 @@
     },
     {
       "run_id": "20261129T143437Z-2f942612",
-      "games": 1,
-      "margin_mae": 20.19137029464799,
-      "total_mae": 18.90002937802773,
-      "winner_accuracy": 0.0,
-      "market_games": 1,
-      "matched_model_margin_mae": 20.19137029464799,
-      "market_margin_mae": 16.5,
-      "market_total_games": 1,
-      "matched_model_total_mae": 18.90002937802773,
-      "market_total_mae": 15.5,
+      "games": 4,
+      "margin_mae": 8.658650799863612,
+      "total_mae": 13.212374687357723,
+      "winner_accuracy": 0.75,
+      "market_games": 4,
+      "matched_model_margin_mae": 8.658650799863612,
+      "market_margin_mae": 11.0,
+      "market_total_games": 4,
+      "matched_model_total_mae": 13.212374687357723,
+      "market_total_mae": 10.375,
       "margin_disagreement_buckets": [
         {
           "bucket": "0-2",
-          "games": 0,
-          "wins": 0,
-          "losses": 0,
+          "games": 2,
+          "wins": 1,
+          "losses": 1,
           "pushes": 0,
-          "ats_rate": null,
-          "model_mae": null,
-          "market_mae": null
+          "ats_rate": 0.5,
+          "model_mae": 3.75656752057309,
+          "market_mae": 3.5
         },
         {
           "bucket": "2-4",
@@ -1619,13 +1619,13 @@
         },
         {
           "bucket": "8+",
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
           "pushes": 0,
-          "ats_rate": null,
-          "model_mae": null,
-          "market_mae": null
+          "ats_rate": 1.0,
+          "model_mae": 6.930097863660279,
+          "market_mae": 20.5
         }
       ],
       "qb_shadow_games": 0,
@@ -1633,6 +1633,6 @@
       "qb_shadow_independent_margin_mae": null
     }
   ],
-  "updated_at": "2026-12-05T02:28:59.310260+00:00",
+  "updated_at": "2026-12-05T12:06:48.480510+00:00",
   "schema_version": 3
 }
