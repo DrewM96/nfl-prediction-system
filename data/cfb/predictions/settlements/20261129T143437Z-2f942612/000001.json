@@ -1,0 +1,14 @@
+{
+  "run_id": "20261129T143437Z-2f942612",
+  "revision": 1,
+  "scored_at": "2026-12-05T02:28:58.932857+00:00",
+  "source": "CollegeFootballData games",
+  "results": [
+    {
+      "game_id": "401869535",
+      "status": "final",
+      "actual_home_margin": -3.0,
+      "actual_total": 37.0
+    }
+  ]
+}
