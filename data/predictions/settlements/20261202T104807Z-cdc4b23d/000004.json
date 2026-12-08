@@ -1,0 +1,14 @@
+{
+  "run_id": "20261202T104807Z-cdc4b23d",
+  "revision": 4,
+  "scored_at": "2026-12-08T23:39:49.065766+00:00",
+  "source": "nflverse schedules",
+  "results": [
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "status": "final",
+      "actual_home_margin": 26.0,
+      "actual_total": 46.0
+    }
+  ]
+}
