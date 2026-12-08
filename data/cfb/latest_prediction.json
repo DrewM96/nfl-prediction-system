@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "20261206T153243Z-9665768a",
-  "path": "20261206T153243Z-9665768a.json",
-  "model_hash": "c30c3328a50b4d03a4584cdac3ad6c397f43bfe9e02922524c20cdd4d01f95e3",
-  "manifest_path": "data/cfb/models/manifest-c30c3328a50b4d03a4584cdac3ad6c397f43bfe9e02922524c20cdd4d01f95e3.json",
-  "rankings_path": "data/cfb/power_rankings-c30c3328a50b4d03a4584cdac3ad6c397f43bfe9e02922524c20cdd4d01f95e3.json"
+  "run_id": "20261208T005437Z-46df0444",
+  "path": "20261208T005437Z-46df0444.json",
+  "model_hash": "c053eca24dfb6c02892f68ef98f0ef660c4a65de95ddd0ed81f5fd17cc51ffc2",
+  "manifest_path": "data/cfb/models/manifest-c053eca24dfb6c02892f68ef98f0ef660c4a65de95ddd0ed81f5fd17cc51ffc2.json",
+  "rankings_path": "data/cfb/power_rankings-c053eca24dfb6c02892f68ef98f0ef660c4a65de95ddd0ed81f5fd17cc51ffc2.json"
 }
