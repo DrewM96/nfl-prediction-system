@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "created_at": "2026-12-02T10:47:01.423359+00:00",
+  "created_at": "2026-12-08T23:38:34.074921+00:00",
   "prediction_season": 2026,
   "training_seasons": [
     2022,
@@ -9,9 +9,9 @@
     2025,
     2026
   ],
-  "data_cutoff": "2026-11-30",
-  "raw_data_hash": "b0586bcca75d7ba5b82ebc40bd98c967e165fbde556153100d936cb861ea2409",
-  "git_commit": "e31ad4dc298412765b8823d590785c6245823655",
+  "data_cutoff": "2026-12-07",
+  "raw_data_hash": "7408427090f64d1153d8eb56c69f23d3d3d8036b3fdf3d0e937b60c68391d381",
+  "git_commit": "704a9ab0cfab0179e6e7c968dbce7379c18559d3",
   "libraries": {
     "scikit_learn": "1.7.1",
     "joblib": "1.5.1"
@@ -45,42 +45,42 @@
         "week",
         "home_field"
       ],
-      "residual_std": 13.126035813391528,
+      "residual_std": 13.12695797403452,
       "metrics": {
         "ridge_alpha": 50.0,
-        "oof_rows": 902.0,
-        "mae": 10.183929378220673,
-        "rmse": 13.11885794027554,
-        "bias": 0.05127839718412322,
+        "oof_rows": 916.0,
+        "mae": 10.195917006699228,
+        "rmse": 13.119899132951925,
+        "bias": -0.05335382274830298,
         "prequential_evaluation": 1.0,
         "latest_holdout_season": 2026.0,
-        "latest_holdout_rows": 179.0,
-        "latest_holdout_mae": 9.588539234245024,
-        "uncertainty_oof_rows": 889.0,
-        "interval_80_coverage": 0.7851518560179978,
-        "interval_80_mean_width": 34.06195458942044,
-        "pinball_p10": 2.2526600740923426,
-        "pinball_p90": 2.4631418263024196,
-        "winner_oof_rows": 887.0,
-        "winner_brier": 0.2239403648326977,
-        "winner_log_loss": 0.6377946032977334,
-        "winner_calibration_error": 0.028262303993456594,
-        "baseline_mae": 10.58130081300813,
-        "mae_improvement_vs_baseline": 0.3973714347874573,
-        "mae_difference_vs_baseline_95_low": -0.7145482826540885,
-        "mae_difference_vs_baseline_95_high": -0.08835545848710741,
-        "latest_holdout_baseline_mae": 9.945996275605214
+        "latest_holdout_rows": 193.0,
+        "latest_holdout_mae": 9.68862280783059,
+        "uncertainty_oof_rows": 903.0,
+        "interval_80_coverage": 0.7851605758582503,
+        "interval_80_mean_width": 34.05548482845968,
+        "pinball_p10": 2.254350596100581,
+        "pinball_p90": 2.4575989991144445,
+        "winner_oof_rows": 901.0,
+        "winner_brier": 0.22434387527034622,
+        "winner_log_loss": 0.6386514024658239,
+        "winner_calibration_error": 0.02361498863669447,
+        "baseline_mae": 10.62772925764192,
+        "mae_improvement_vs_baseline": 0.43181225094269315,
+        "mae_difference_vs_baseline_95_low": -0.7272777298784667,
+        "mae_difference_vs_baseline_95_high": -0.10855868680328422,
+        "latest_holdout_baseline_mae": 10.212435233160623
       },
       "files": [
         {
-          "path": "v3_game_margin_0_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.6820295631023203,
-          "sha256": "c36ebd01fc2f29fca009912328a4909d4bce9050b0b2a96eb6e0b6ca82daf0be"
+          "path": "v3_game_margin_0_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.6804812128591967,
+          "sha256": "4d1c2f5369beedc9b8b99e9b409bbe4e26ac5a3e95dc45a531c42ee88be49711"
         },
         {
-          "path": "v3_game_margin_1_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.3179704368976797,
-          "sha256": "e25c18b51740d56dffcc83d191b8f1277a73e380f10a12d150d6b1da0984ef81"
+          "path": "v3_game_margin_1_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.3195187871408033,
+          "sha256": "9ce9d1599c60d2df5b194a4115806a87fc4436c3dcdfb3d93232a2ad1996bb23"
         }
       ]
     },
@@ -118,38 +118,38 @@
         "away_roster_ol_continuity_delta",
         "away_roster_skill_continuity_delta"
       ],
-      "residual_std": 13.645549981094666,
+      "residual_std": 13.658421160012299,
       "metrics": {
         "ridge_alpha": 50.0,
-        "oof_rows": 902.0,
-        "mae": 10.633729514488575,
-        "rmse": 13.694527967419434,
-        "bias": -1.2431786942150305,
+        "oof_rows": 916.0,
+        "mae": 10.641337401010832,
+        "rmse": 13.703925356367709,
+        "bias": -1.203645084245038,
         "prequential_evaluation": 1.0,
         "latest_holdout_season": 2026.0,
-        "latest_holdout_rows": 179.0,
-        "latest_holdout_mae": 11.656427639549115,
-        "uncertainty_oof_rows": 889.0,
-        "interval_80_coverage": 0.796400449943757,
-        "interval_80_mean_width": 34.45470429416151,
-        "pinball_p10": 2.3128035998485106,
-        "pinball_p90": 2.592731661096944,
-        "baseline_mae": 10.891290817131102,
-        "mae_improvement_vs_baseline": 0.25756130264252697,
-        "mae_difference_vs_baseline_95_low": -0.4580936216627695,
-        "mae_difference_vs_baseline_95_high": -0.05749329909659216,
-        "latest_holdout_baseline_mae": 11.399227206903195
+        "latest_holdout_rows": 193.0,
+        "latest_holdout_mae": 11.618350179981958,
+        "uncertainty_oof_rows": 903.0,
+        "interval_80_coverage": 0.7973421926910299,
+        "interval_80_mean_width": 34.462790646193525,
+        "pinball_p10": 2.308038950917215,
+        "pinball_p90": 2.6016499665573978,
+        "baseline_mae": 10.899854158213063,
+        "mae_improvement_vs_baseline": 0.2585167572022318,
+        "mae_difference_vs_baseline_95_low": -0.45840861502589586,
+        "mae_difference_vs_baseline_95_high": -0.06651986028534246,
+        "latest_holdout_baseline_mae": 11.403024673091107
       },
       "files": [
         {
-          "path": "v3_game_total_0_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.6499297680797583,
-          "sha256": "02e20e660cabfbed60bf4a36f9a1814635951c0854ceb73fb7508e71ae182195"
+          "path": "v3_game_total_0_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.6434963517456115,
+          "sha256": "930b370b1a31259dcda466a10dab50fb80504ac83ae7533ce3c5012896740681"
         },
         {
-          "path": "v3_game_total_1_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.35007023192024167,
-          "sha256": "62f4b81ca948a18e49422858f24ad06d95d6641ff7d568a1d06ca9366d079625"
+          "path": "v3_game_total_1_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.3565036482543885,
+          "sha256": "ed3f33bb8f1a84c905b618bf28ee23da6d61ce40769f1b0501ed8faaa5040994"
         }
       ]
     },
@@ -166,41 +166,41 @@
         "snap_share_l4",
         "opponent_def_epa"
       ],
-      "residual_std": 84.92681023872998,
+      "residual_std": 85.25915757715659,
       "metrics": {
         "ridge_alpha": 10.0,
-        "oof_rows": 2712.0,
-        "mae": 66.80622161800054,
-        "rmse": 84.95930785881374,
-        "bias": 2.860138841139466,
+        "oof_rows": 2747.0,
+        "mae": 67.01284828434876,
+        "rmse": 85.28257762876943,
+        "bias": 2.5768781130596405,
         "prequential_evaluation": 1.0,
         "latest_holdout_season": 2026.0,
-        "latest_holdout_rows": 426.0,
-        "latest_holdout_mae": 66.2962687509349,
-        "uncertainty_oof_rows": 2676.0,
-        "interval_80_coverage": 0.8191330343796711,
-        "interval_80_mean_width": 221.49408710386638,
-        "pinball_p10": 14.878479069472098,
-        "pinball_p90": 15.403991576069508,
-        "baseline_mae": 69.05124499181949,
-        "mae_improvement_vs_baseline": 2.2450233738189525,
-        "mae_difference_vs_baseline_95_low": -2.9861969297041457,
-        "mae_difference_vs_baseline_95_high": -1.498129077128791,
-        "latest_holdout_baseline_mae": 69.73040731781815
+        "latest_holdout_rows": 461.0,
+        "latest_holdout_mae": 67.5662292776287,
+        "uncertainty_oof_rows": 2711.0,
+        "interval_80_coverage": 0.8177794171892291,
+        "interval_80_mean_width": 221.44490265218863,
+        "pinball_p10": 14.934385928335383,
+        "pinball_p90": 15.49625603899907,
+        "baseline_mae": 69.26949717101868,
+        "mae_improvement_vs_baseline": 2.2566488866699217,
+        "mae_difference_vs_baseline_95_low": -2.9954997150557747,
+        "mae_difference_vs_baseline_95_high": -1.5258306979701177,
+        "latest_holdout_baseline_mae": 70.97936188365367
       },
       "files": [
         {
-          "path": "v3_passing_yards_0_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.3227705982532095,
-          "sha256": "cdd871410c613ed57b91b145a47ec8f7fc4d5e57ee0e99ac7a7eac33907c9b95"
+          "path": "v3_passing_yards_0_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.34208264122659005,
+          "sha256": "b5b4eec72c7c221f8fd42d63d4cdfafa352e7dc23cafa4887b13611c6cdb9d16"
         },
         {
-          "path": "v3_passing_yards_1_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.4972294017467906,
-          "sha256": "3e2026c5e32c9c6d2dd48b42dba4b9a715e4690904ba57007e14f5bdd45c6fbc"
+          "path": "v3_passing_yards_1_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.47791735877340996,
+          "sha256": "55f81a12cd6415afc525ebe6d334164f31015f2e825ad2b7852ba72a099f395d"
         },
         {
-          "path": "v3_passing_yards_2_13324decca1140beb82304d3ef01002f.joblib",
+          "path": "v3_passing_yards_2_caf26b834236478e983c2dc8fcf6f100.joblib",
           "weight": 0.17999999999999994,
           "sha256": "ff517e22af4b0694a109fe61627d87df21a1ba444aa7ba84d2ad7bdb8fa12ee7"
         }
@@ -220,41 +220,41 @@
         "snap_share_l4",
         "opponent_def_epa"
       ],
-      "residual_std": 23.214806270459253,
+      "residual_std": 23.229471036198415,
       "metrics": {
         "ridge_alpha": 10.0,
-        "oof_rows": 25075.0,
-        "mae": 15.765833181726137,
-        "rmse": 23.2156699982288,
-        "bias": -0.24818521930102325,
+        "oof_rows": 25384.0,
+        "mae": 15.754085216505105,
+        "rmse": 23.23045883724624,
+        "bias": -0.25913506205914244,
         "prequential_evaluation": 1.0,
         "latest_holdout_season": 2026.0,
-        "latest_holdout_rows": 3856.0,
-        "latest_holdout_mae": 15.591813549706039,
-        "uncertainty_oof_rows": 24778.0,
-        "interval_80_coverage": 0.863629025748648,
-        "interval_80_mean_width": 61.44481630720831,
-        "pinball_p10": 3.5848509781245625,
-        "pinball_p90": 5.147446942545151,
-        "baseline_mae": 16.465420392038183,
-        "mae_improvement_vs_baseline": 0.6995872103120462,
-        "mae_difference_vs_baseline_95_low": -0.7797980995165381,
-        "mae_difference_vs_baseline_95_high": -0.6116090911849907,
-        "latest_holdout_baseline_mae": 16.369331341692934
+        "latest_holdout_rows": 4165.0,
+        "latest_holdout_mae": 15.53312488635034,
+        "uncertainty_oof_rows": 25087.0,
+        "interval_80_coverage": 0.8639135807390281,
+        "interval_80_mean_width": 61.420913365991616,
+        "pinball_p10": 3.5852828266098586,
+        "pinball_p90": 5.15213785672206,
+        "baseline_mae": 16.452456239907242,
+        "mae_improvement_vs_baseline": 0.698371023402137,
+        "mae_difference_vs_baseline_95_low": -0.7806538956449128,
+        "mae_difference_vs_baseline_95_high": -0.6115174581382127,
+        "latest_holdout_baseline_mae": 16.29744886362929
       },
       "files": [
         {
-          "path": "v3_receiving_yards_0_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.6160148056513901,
-          "sha256": "124561a8c5a3ba7c5bacc42a33011131149f38fe543cef3e684bb0f51a135fd1"
+          "path": "v3_receiving_yards_0_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.6198151100221395,
+          "sha256": "e23e030f2551c1e4cc2bf169165e2c90662e7910aed5e16c17157a1e0c3a99dc"
         },
         {
-          "path": "v3_receiving_yards_1_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.20398519434860998,
-          "sha256": "09bc97a8c11adb47fff24b0a04158b14213aad2afccf921d0e6fd82ce827a81e"
+          "path": "v3_receiving_yards_1_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.20018488997786055,
+          "sha256": "05c5099f4c316ee0a5c4f9657bedae1f738bfe5382626c2c4e1b4fcdae051274"
         },
         {
-          "path": "v3_receiving_yards_2_13324decca1140beb82304d3ef01002f.joblib",
+          "path": "v3_receiving_yards_2_caf26b834236478e983c2dc8fcf6f100.joblib",
           "weight": 0.17999999999999994,
           "sha256": "ff517e22af4b0694a109fe61627d87df21a1ba444aa7ba84d2ad7bdb8fa12ee7"
         }
@@ -272,41 +272,41 @@
         "snap_share_l4",
         "opponent_def_epa"
       ],
-      "residual_std": 1.6965426962183525,
+      "residual_std": 1.6948079378523366,
       "metrics": {
         "ridge_alpha": 10.0,
-        "oof_rows": 25075.0,
-        "mae": 1.240181604742991,
-        "rmse": 1.6965186445871476,
-        "bias": 0.005759971093541531,
+        "oof_rows": 25384.0,
+        "mae": 1.2381931859898676,
+        "rmse": 1.6947902051366326,
+        "bias": 0.007283549143812645,
         "prequential_evaluation": 1.0,
         "latest_holdout_season": 2026.0,
-        "latest_holdout_rows": 3856.0,
-        "latest_holdout_mae": 1.2152430969282615,
-        "uncertainty_oof_rows": 24778.0,
-        "interval_80_coverage": 0.8504318346920655,
-        "interval_80_mean_width": 4.500860252044189,
-        "pinball_p10": 0.2693041419189527,
-        "pinball_p90": 0.3558689693418316,
-        "baseline_mae": 1.279942661368559,
-        "mae_improvement_vs_baseline": 0.03976105662556795,
-        "mae_difference_vs_baseline_95_low": -0.044975042136674366,
-        "mae_difference_vs_baseline_95_high": -0.03459867832995248,
-        "latest_holdout_baseline_mae": 1.2571430240865926
+        "latest_holdout_rows": 4165.0,
+        "latest_holdout_mae": 1.204974664103644,
+        "uncertainty_oof_rows": 25087.0,
+        "interval_80_coverage": 0.8509188025670666,
+        "interval_80_mean_width": 4.498984573722864,
+        "pinball_p10": 0.2690596544933812,
+        "pinball_p90": 0.35565244257193235,
+        "baseline_mae": 1.2776585398748994,
+        "mae_improvement_vs_baseline": 0.039465353885031806,
+        "mae_difference_vs_baseline_95_low": -0.044596249043252364,
+        "mae_difference_vs_baseline_95_high": -0.03421726602594289,
+        "latest_holdout_baseline_mae": 1.2449137198669218
       },
       "files": [
         {
-          "path": "v3_receptions_0_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.578758437600709,
-          "sha256": "d57161fc9a3fa443837d7c4daf8abdde9cd00f05372d05361811d100fc44221f"
+          "path": "v3_receptions_0_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.5767093719381792,
+          "sha256": "59e34bb9ac1b10228ece7873a3236426e27fe157bb8adcb7d416044d5a0e3efc"
         },
         {
-          "path": "v3_receptions_1_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.20124156239929106,
-          "sha256": "3e968804c9c2eab4a59db186ff5a5f02e447379d3fbb1a43ceb8b7babe4d0254"
+          "path": "v3_receptions_1_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.20329062806182085,
+          "sha256": "b4506989f5ca3eb6e7f2b89d3febaf8258b04ccd0c41109c39667f764dbc0581"
         },
         {
-          "path": "v3_receptions_2_13324decca1140beb82304d3ef01002f.joblib",
+          "path": "v3_receptions_2_caf26b834236478e983c2dc8fcf6f100.joblib",
           "weight": 0.21999999999999997,
           "sha256": "ff517e22af4b0694a109fe61627d87df21a1ba444aa7ba84d2ad7bdb8fa12ee7"
         }
@@ -324,42 +324,42 @@
         "snap_share_l4",
         "opponent_def_epa"
       ],
-      "residual_std": 17.70499907732014,
+      "residual_std": 17.725930384408308,
       "metrics": {
         "ridge_alpha": 10.0,
-        "oof_rows": 20821.0,
-        "mae": 9.019293303175273,
-        "rmse": 17.704827385699737,
-        "bias": -0.09474047658040378,
+        "oof_rows": 21078.0,
+        "mae": 9.027370511990918,
+        "rmse": 17.72569973214129,
+        "bias": -0.08203625511858673,
         "prequential_evaluation": 1.0,
         "latest_holdout_season": 2026.0,
-        "latest_holdout_rows": 3147.0,
-        "latest_holdout_mae": 8.439755465857834,
-        "uncertainty_oof_rows": 20587.0,
-        "interval_80_coverage": 0.8791956088793899,
-        "interval_80_mean_width": 47.46896211445252,
-        "pinball_p10": 3.1268780473857167,
-        "pinball_p90": 3.8826834932572933,
-        "baseline_mae": 9.135849465254289,
-        "mae_improvement_vs_baseline": 0.11655616207901609,
-        "mae_difference_vs_baseline_95_low": -0.14954761998357355,
-        "mae_difference_vs_baseline_95_high": -0.08519907766385225,
-        "latest_holdout_baseline_mae": 8.525205860781316
+        "latest_holdout_rows": 3404.0,
+        "latest_holdout_mae": 8.533525334132444,
+        "uncertainty_oof_rows": 20844.0,
+        "interval_80_coverage": 0.8791498752638649,
+        "interval_80_mean_width": 47.44322378787304,
+        "pinball_p10": 3.132330075143228,
+        "pinball_p90": 3.8844028611637422,
+        "baseline_mae": 9.147319501213275,
+        "mae_improvement_vs_baseline": 0.11994898922235642,
+        "mae_difference_vs_baseline_95_low": -0.15204395813864585,
+        "mae_difference_vs_baseline_95_high": -0.08602718112108375,
+        "latest_holdout_baseline_mae": 8.642333012453774
       },
       "files": [
         {
-          "path": "v3_rushing_yards_0_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.29967764285359644,
-          "sha256": "96211706683f1f7e3c9512ab2e472a942e48b8e3a2d697c353170096752b0161"
+          "path": "v3_rushing_yards_0_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.30560934124300426,
+          "sha256": "470423a8c64c6f6b6f57552e3499039562b5d4574f60a6adced7041e48ad2bb6"
         },
         {
-          "path": "v3_rushing_yards_1_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.12032235714640355,
-          "sha256": "3c78ac6309815de99ba84c76bef836cf5344fb6c8672774f4d3526fc78a9ad60"
+          "path": "v3_rushing_yards_1_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.13439065875699574,
+          "sha256": "340164ff43926aa5fb5213510319ba44a371dbab4b28833a9e96b757e9df7284"
         },
         {
-          "path": "v3_rushing_yards_2_13324decca1140beb82304d3ef01002f.joblib",
-          "weight": 0.5800000000000001,
+          "path": "v3_rushing_yards_2_caf26b834236478e983c2dc8fcf6f100.joblib",
+          "weight": 0.56,
           "sha256": "ff517e22af4b0694a109fe61627d87df21a1ba444aa7ba84d2ad7bdb8fa12ee7"
         }
       ]
