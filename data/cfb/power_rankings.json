@@ -2,12 +2,12 @@
   "schema_version": 1,
   "sport": "college_football",
   "kind": "blended_common_opponent_results",
-  "created_at": "2026-12-06T15:31:50.164207+00:00",
+  "created_at": "2026-12-08T00:53:34.746877+00:00",
   "prediction_season": 2026,
-  "data_cutoff": "2026-12-06T15:31:50.164207+00:00",
+  "data_cutoff": "2026-12-08T00:53:34.746877+00:00",
   "forecast_week": 15,
   "preseason_prior_cutoff": "2026-08-29T16:00:00+00:00",
-  "model_hash": "c30c3328a50b4d03a4584cdac3ad6c397f43bfe9e02922524c20cdd4d01f95e3",
+  "model_hash": "c053eca24dfb6c02892f68ef98f0ef660c4a65de95ddd0ed81f5fd17cc51ffc2",
   "display_count": 30,
   "team_count": 138,
   "game_count": 774,
@@ -21,9 +21,9 @@
   "home_field_points": 3.0,
   "incremental_home_field_points": 3.0,
   "designated_home_bias": 0.0,
-  "model_disagreement_mae": 0.9448929378119214,
-  "line_fit_mae": 0.9448929378119214,
-  "line_fit_rmse": 1.1775408589611263,
+  "model_disagreement_mae": 0.9448929378119205,
+  "line_fit_mae": 0.9448929378119205,
+  "line_fit_rmse": 1.1775408589611251,
   "input_coverage": {
     "scheduled_fbs_teams": 138,
     "returning_production_teams": 136,
@@ -36,9 +36,9 @@
     {
       "rank": 1,
       "team": "Georgia",
-      "rating": 35.68653083615041,
-      "common_opponent_rating": 37.1733824322009,
-      "results_rating": 31.225976047998937,
+      "rating": 35.68653083615042,
+      "common_opponent_rating": 37.17338243220092,
+      "results_rating": 31.225976047998934,
       "conference": "SEC",
       "completed_games": 12,
       "scheduled_games": 0
@@ -46,9 +46,9 @@
     {
       "rank": 2,
       "team": "Notre Dame",
-      "rating": 27.757646351972742,
-      "common_opponent_rating": 28.616965496218956,
-      "results_rating": 25.1796889192341,
+      "rating": 27.75764635197272,
+      "common_opponent_rating": 28.61696549621893,
+      "results_rating": 25.179688919234092,
       "conference": "FBS Independents",
       "completed_games": 12,
       "scheduled_games": 0
@@ -57,8 +57,8 @@
       "rank": 3,
       "team": "Ohio State",
       "rating": 24.828554833675543,
-      "common_opponent_rating": 25.466824910085936,
-      "results_rating": 22.91374460444436,
+      "common_opponent_rating": 25.46682491008594,
+      "results_rating": 22.91374460444435,
       "conference": "Big Ten",
       "completed_games": 12,
       "scheduled_games": 0
@@ -66,9 +66,9 @@
     {
       "rank": 4,
       "team": "Texas",
-      "rating": 22.977892350437145,
-      "common_opponent_rating": 23.275957087026814,
-      "results_rating": 22.08369814066813,
+      "rating": 22.977892350437152,
+      "common_opponent_rating": 23.27595708702683,
+      "results_rating": 22.083698140668126,
       "conference": "SEC",
       "completed_games": 13,
       "scheduled_games": 0
@@ -76,8 +76,8 @@
     {
       "rank": 5,
       "team": "Miami",
-      "rating": 21.914242384150512,
-      "common_opponent_rating": 22.298874648173467,
+      "rating": 21.914242384150526,
+      "common_opponent_rating": 22.29887464817348,
       "results_rating": 20.760345592081656,
       "conference": "ACC",
       "completed_games": 12,
@@ -86,8 +86,8 @@
     {
       "rank": 6,
       "team": "USC",
-      "rating": 21.365187460176923,
-      "common_opponent_rating": 23.67237393898818,
+      "rating": 21.365187460176912,
+      "common_opponent_rating": 23.672373938988162,
       "results_rating": 14.443628023743154,
       "conference": "Big Ten",
       "completed_games": 12,
@@ -106,9 +106,9 @@
     {
       "rank": 8,
       "team": "Tennessee",
-      "rating": 20.93292420598741,
-      "common_opponent_rating": 21.629690028281154,
-      "results_rating": 18.842626739106166,
+      "rating": 20.932924205987394,
+      "common_opponent_rating": 21.62969002828114,
+      "results_rating": 18.842626739106162,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -116,9 +116,9 @@
     {
       "rank": 9,
       "team": "Alabama",
-      "rating": 19.807371731422652,
+      "rating": 19.80737173142265,
       "common_opponent_rating": 19.23769374812629,
-      "results_rating": 21.516405681311735,
+      "results_rating": 21.516405681311728,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -126,9 +126,9 @@
     {
       "rank": 10,
       "team": "Wake Forest",
-      "rating": 19.210520436879385,
-      "common_opponent_rating": 19.563332119704523,
-      "results_rating": 18.152085388403982,
+      "rating": 19.210520436879374,
+      "common_opponent_rating": 19.56333211970451,
+      "results_rating": 18.15208538840398,
       "conference": "ACC",
       "completed_games": 12,
       "scheduled_games": 0
@@ -136,8 +136,8 @@
     {
       "rank": 11,
       "team": "Utah",
-      "rating": 18.56500782923399,
-      "common_opponent_rating": 19.152751762142778,
+      "rating": 18.565007829234,
+      "common_opponent_rating": 19.152751762142785,
       "results_rating": 16.801776030507636,
       "conference": "Big 12",
       "completed_games": 12,
@@ -148,7 +148,7 @@
       "team": "Texas Tech",
       "rating": 17.29601416565099,
       "common_opponent_rating": 18.017955709520336,
-      "results_rating": 15.130189534042954,
+      "results_rating": 15.130189534042952,
       "conference": "Big 12",
       "completed_games": 12,
       "scheduled_games": 0
@@ -156,9 +156,9 @@
     {
       "rank": 13,
       "team": "LSU",
-      "rating": 16.631051520539486,
-      "common_opponent_rating": 16.142550400119475,
-      "results_rating": 18.096554881799513,
+      "rating": 16.631051520539465,
+      "common_opponent_rating": 16.14255040011945,
+      "results_rating": 18.096554881799506,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -166,9 +166,9 @@
     {
       "rank": 14,
       "team": "Iowa",
-      "rating": 16.474688530793955,
-      "common_opponent_rating": 16.80391187512721,
-      "results_rating": 15.487018497794203,
+      "rating": 16.47468853079394,
+      "common_opponent_rating": 16.803911875127188,
+      "results_rating": 15.487018497794194,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -176,8 +176,8 @@
     {
       "rank": 15,
       "team": "Indiana",
-      "rating": 16.051826176316595,
-      "common_opponent_rating": 15.457399486640398,
+      "rating": 16.051826176316588,
+      "common_opponent_rating": 15.457399486640389,
       "results_rating": 17.83510624534518,
       "conference": "Big Ten",
       "completed_games": 12,
@@ -186,9 +186,9 @@
     {
       "rank": 16,
       "team": "Oklahoma",
-      "rating": 15.962344262523978,
-      "common_opponent_rating": 16.97669982872006,
-      "results_rating": 12.919277563935722,
+      "rating": 15.962344262523956,
+      "common_opponent_rating": 16.976699828720037,
+      "results_rating": 12.919277563935717,
       "conference": "SEC",
       "completed_games": 12,
       "scheduled_games": 0
@@ -196,8 +196,8 @@
     {
       "rank": 17,
       "team": "Ole Miss",
-      "rating": 15.130811447215262,
-      "common_opponent_rating": 14.715807522166656,
+      "rating": 15.130811447215276,
+      "common_opponent_rating": 14.715807522166674,
       "results_rating": 16.37582322236108,
       "conference": "SEC",
       "completed_games": 11,
@@ -206,9 +206,9 @@
     {
       "rank": 18,
       "team": "BYU",
-      "rating": 14.665633388951836,
-      "common_opponent_rating": 15.41374994404104,
-      "results_rating": 12.421283723684226,
+      "rating": 14.66563338895184,
+      "common_opponent_rating": 15.413749944041044,
+      "results_rating": 12.421283723684223,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -216,9 +216,9 @@
     {
       "rank": 19,
       "team": "Washington",
-      "rating": 13.51788731256629,
-      "common_opponent_rating": 14.952995358446982,
-      "results_rating": 9.212563174924213,
+      "rating": 13.517887312566288,
+      "common_opponent_rating": 14.95299535844698,
+      "results_rating": 9.212563174924211,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -226,9 +226,9 @@
     {
       "rank": 20,
       "team": "Louisville",
-      "rating": 11.966226309702225,
-      "common_opponent_rating": 11.967775774087306,
-      "results_rating": 11.96157791654699,
+      "rating": 11.966226309702217,
+      "common_opponent_rating": 11.967775774087297,
+      "results_rating": 11.96157791654698,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -236,9 +236,9 @@
     {
       "rank": 21,
       "team": "Georgia Southern",
-      "rating": 11.595792195515847,
-      "common_opponent_rating": 13.570829037621204,
-      "results_rating": 5.670681669199776,
+      "rating": 11.595792195515827,
+      "common_opponent_rating": 13.570829037621179,
+      "results_rating": 5.670681669199777,
       "conference": "Sun Belt",
       "completed_games": 12,
       "scheduled_games": 0
@@ -246,9 +246,9 @@
     {
       "rank": 22,
       "team": "Arizona",
-      "rating": 10.908920749390987,
-      "common_opponent_rating": 10.5799495365687,
-      "results_rating": 11.895834387857848,
+      "rating": 10.90892074939098,
+      "common_opponent_rating": 10.579949536568693,
+      "results_rating": 11.895834387857843,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -256,9 +256,9 @@
     {
       "rank": 23,
       "team": "Auburn",
-      "rating": 10.292859532849086,
-      "common_opponent_rating": 10.363148966652261,
-      "results_rating": 10.081991231439561,
+      "rating": 10.292859532849072,
+      "common_opponent_rating": 10.363148966652243,
+      "results_rating": 10.081991231439558,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -266,9 +266,9 @@
     {
       "rank": 24,
       "team": "Florida",
-      "rating": 10.114286302497472,
-      "common_opponent_rating": 9.776200850664134,
-      "results_rating": 11.128542657997485,
+      "rating": 10.114286302497458,
+      "common_opponent_rating": 9.776200850664116,
+      "results_rating": 11.128542657997482,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -276,9 +276,9 @@
     {
       "rank": 25,
       "team": "Missouri",
-      "rating": 9.85828386909128,
-      "common_opponent_rating": 9.447950659441789,
-      "results_rating": 11.089283498039755,
+      "rating": 9.85828386909127,
+      "common_opponent_rating": 9.447950659441778,
+      "results_rating": 11.089283498039748,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -286,9 +286,9 @@
     {
       "rank": 26,
       "team": "Texas A&M",
-      "rating": 9.225119975779947,
-      "common_opponent_rating": 8.870088830178112,
-      "results_rating": 10.290213412585455,
+      "rating": 9.225119975779972,
+      "common_opponent_rating": 8.870088830178148,
+      "results_rating": 10.290213412585448,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -296,9 +296,9 @@
     {
       "rank": 27,
       "team": "South Carolina",
-      "rating": 8.641027461478881,
-      "common_opponent_rating": 8.41857418022428,
-      "results_rating": 9.308387305242684,
+      "rating": 8.64102746147889,
+      "common_opponent_rating": 8.418574180224292,
+      "results_rating": 9.308387305242682,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -306,9 +306,9 @@
     {
       "rank": 28,
       "team": "Boise State",
-      "rating": 8.601090721336915,
-      "common_opponent_rating": 8.504569646415883,
-      "results_rating": 8.89065394610001,
+      "rating": 8.60109072133691,
+      "common_opponent_rating": 8.504569646415877,
+      "results_rating": 8.890653946100008,
       "conference": "Pac-12",
       "completed_games": 12,
       "scheduled_games": 0
@@ -316,9 +316,9 @@
     {
       "rank": 29,
       "team": "Nebraska",
-      "rating": 8.488226903027378,
-      "common_opponent_rating": 7.713112220197455,
-      "results_rating": 10.813570951517153,
+      "rating": 8.48822690302738,
+      "common_opponent_rating": 7.713112220197458,
+      "results_rating": 10.813570951517148,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -326,9 +326,9 @@
     {
       "rank": 30,
       "team": "James Madison",
-      "rating": 8.337468355002818,
-      "common_opponent_rating": 8.258484738735579,
-      "results_rating": 8.574419203804537,
+      "rating": 8.337468355002825,
+      "common_opponent_rating": 8.258484738735588,
+      "results_rating": 8.574419203804538,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -336,9 +336,9 @@
     {
       "rank": 31,
       "team": "New Mexico",
-      "rating": 8.1130765268282,
-      "common_opponent_rating": 8.544151113238934,
-      "results_rating": 6.819852767595995,
+      "rating": 8.113076526828202,
+      "common_opponent_rating": 8.544151113238938,
+      "results_rating": 6.8198527675959975,
       "conference": "Mountain West",
       "completed_games": 12,
       "scheduled_games": 0
@@ -347,8 +347,8 @@
       "rank": 32,
       "team": "Wisconsin",
       "rating": 8.080642918051277,
-      "common_opponent_rating": 7.520559999591129,
-      "results_rating": 9.760891673431717,
+      "common_opponent_rating": 7.520559999591132,
+      "results_rating": 9.76089167343171,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -356,9 +356,9 @@
     {
       "rank": 33,
       "team": "Liberty",
-      "rating": 8.01058719704725,
-      "common_opponent_rating": 8.476651742980273,
-      "results_rating": 6.612393559248185,
+      "rating": 8.010587197047256,
+      "common_opponent_rating": 8.476651742980279,
+      "results_rating": 6.612393559248187,
       "conference": "Conference USA",
       "completed_games": 12,
       "scheduled_games": 0
@@ -366,9 +366,9 @@
     {
       "rank": 34,
       "team": "UCLA",
-      "rating": 7.468552290890033,
-      "common_opponent_rating": 6.754504794209752,
-      "results_rating": 9.610694780930872,
+      "rating": 7.468552290890049,
+      "common_opponent_rating": 6.754504794209775,
+      "results_rating": 9.610694780930869,
       "conference": "Big Ten",
       "completed_games": 13,
       "scheduled_games": 0
@@ -376,9 +376,9 @@
     {
       "rank": 35,
       "team": "Northwestern",
-      "rating": 7.38622472384929,
-      "common_opponent_rating": 6.431568735740314,
-      "results_rating": 10.250192688176218,
+      "rating": 7.3862247238492795,
+      "common_opponent_rating": 6.431568735740301,
+      "results_rating": 10.250192688176215,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -386,9 +386,9 @@
     {
       "rank": 36,
       "team": "Clemson",
-      "rating": 6.665130369683978,
-      "common_opponent_rating": 7.465732895714492,
-      "results_rating": 4.263322791592437,
+      "rating": 6.665130369683983,
+      "common_opponent_rating": 7.465732895714499,
+      "results_rating": 4.263322791592436,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -396,9 +396,9 @@
     {
       "rank": 37,
       "team": "North Carolina",
-      "rating": 6.365834924768535,
-      "common_opponent_rating": 6.720210551077145,
-      "results_rating": 5.3027080458427065,
+      "rating": 6.3658349247685395,
+      "common_opponent_rating": 6.720210551077151,
+      "results_rating": 5.302708045842706,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -406,9 +406,9 @@
     {
       "rank": 38,
       "team": "Baylor",
-      "rating": 6.178813087681753,
-      "common_opponent_rating": 5.799216741575486,
-      "results_rating": 7.317602126000554,
+      "rating": 6.178813087681751,
+      "common_opponent_rating": 5.799216741575483,
+      "results_rating": 7.317602126000556,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -416,9 +416,9 @@
     {
       "rank": 39,
       "team": "Houston",
-      "rating": 6.15352376916662,
-      "common_opponent_rating": 5.803766256528954,
-      "results_rating": 7.202796307079618,
+      "rating": 6.153523769166616,
+      "common_opponent_rating": 5.803766256528948,
+      "results_rating": 7.20279630707962,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -426,9 +426,9 @@
     {
       "rank": 40,
       "team": "Kentucky",
-      "rating": 5.434608822361353,
-      "common_opponent_rating": 5.000053565783504,
-      "results_rating": 6.738274592094899,
+      "rating": 5.4346088223613656,
+      "common_opponent_rating": 5.000053565783522,
+      "results_rating": 6.738274592094896,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -436,9 +436,9 @@
     {
       "rank": 41,
       "team": "Duke",
-      "rating": 5.3530674598121,
-      "common_opponent_rating": 4.509510067558223,
-      "results_rating": 7.88373963657373,
+      "rating": 5.353067459812108,
+      "common_opponent_rating": 4.509510067558234,
+      "results_rating": 7.883739636573731,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -446,9 +446,9 @@
     {
       "rank": 42,
       "team": "Texas State",
-      "rating": 4.561767415016256,
-      "common_opponent_rating": 4.881575538433952,
-      "results_rating": 3.6023430447631677,
+      "rating": 4.5617674150162575,
+      "common_opponent_rating": 4.881575538433953,
+      "results_rating": 3.6023430447631695,
       "conference": "Pac-12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -456,9 +456,9 @@
     {
       "rank": 43,
       "team": "Michigan",
-      "rating": 4.5542655526046865,
-      "common_opponent_rating": 4.638381407967119,
-      "results_rating": 4.30191798651739,
+      "rating": 4.554265552604687,
+      "common_opponent_rating": 4.638381407967121,
+      "results_rating": 4.3019179865173856,
       "conference": "Big Ten",
       "completed_games": 12,
       "scheduled_games": 0
@@ -466,9 +466,9 @@
     {
       "rank": 44,
       "team": "Penn State",
-      "rating": 4.4495755660772645,
-      "common_opponent_rating": 2.978609896474198,
-      "results_rating": 8.862472574886462,
+      "rating": 4.449575566077263,
+      "common_opponent_rating": 2.9786098964741994,
+      "results_rating": 8.862472574886455,
       "conference": "Big Ten",
       "completed_games": 12,
       "scheduled_games": 0
@@ -476,9 +476,9 @@
     {
       "rank": 45,
       "team": "SMU",
-      "rating": 4.344794034912678,
-      "common_opponent_rating": 4.15673390770689,
-      "results_rating": 4.908974416530042,
+      "rating": 4.344794034912681,
+      "common_opponent_rating": 4.156733907706894,
+      "results_rating": 4.908974416530041,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -486,9 +486,9 @@
     {
       "rank": 46,
       "team": "Jacksonville State",
-      "rating": 3.388719470227649,
-      "common_opponent_rating": 4.892201919900795,
-      "results_rating": -1.1217278787917873,
+      "rating": 3.3887194702276333,
+      "common_opponent_rating": 4.8922019199007725,
+      "results_rating": -1.121727878791784,
       "conference": "Conference USA",
       "completed_games": 12,
       "scheduled_games": 0
@@ -496,8 +496,8 @@
     {
       "rank": 47,
       "team": "UTSA",
-      "rating": 3.3081429678802503,
-      "common_opponent_rating": 4.171221185939979,
+      "rating": 3.3081429678802525,
+      "common_opponent_rating": 4.171221185939982,
       "results_rating": 0.7189083137010647,
       "conference": "American Athletic",
       "completed_games": 12,
@@ -506,9 +506,9 @@
     {
       "rank": 48,
       "team": "Virginia",
-      "rating": 3.0998353418690034,
-      "common_opponent_rating": 3.0962475349557095,
-      "results_rating": 3.110598762608886,
+      "rating": 3.0998353418689963,
+      "common_opponent_rating": 3.0962475349557006,
+      "results_rating": 3.1105987626088845,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -516,9 +516,9 @@
     {
       "rank": 49,
       "team": "Oregon State",
-      "rating": 2.8665840431572804,
-      "common_opponent_rating": 2.921244869056669,
-      "results_rating": 2.7026015654591142,
+      "rating": 2.8665840431572813,
+      "common_opponent_rating": 2.92124486905667,
+      "results_rating": 2.702601565459116,
       "conference": "Pac-12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -526,9 +526,9 @@
     {
       "rank": 50,
       "team": "TCU",
-      "rating": 2.8383301487320223,
-      "common_opponent_rating": 2.630338275906354,
-      "results_rating": 3.4623057672090267,
+      "rating": 2.8383301487320325,
+      "common_opponent_rating": 2.630338275906368,
+      "results_rating": 3.462305767209026,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -536,9 +536,9 @@
     {
       "rank": 51,
       "team": "Memphis",
-      "rating": 2.8087398467540607,
-      "common_opponent_rating": 2.7622772800213338,
-      "results_rating": 2.9481275469522403,
+      "rating": 2.8087398467540643,
+      "common_opponent_rating": 2.7622772800213378,
+      "results_rating": 2.948127546952243,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -546,9 +546,9 @@
     {
       "rank": 52,
       "team": "UConn",
-      "rating": 2.270163278419645,
-      "common_opponent_rating": 3.5472860456843383,
-      "results_rating": -1.561205023374435,
+      "rating": 2.270163278419644,
+      "common_opponent_rating": 3.547286045684336,
+      "results_rating": -1.5612050233744332,
       "conference": "FBS Independents",
       "completed_games": 11,
       "scheduled_games": 0
@@ -556,9 +556,9 @@
     {
       "rank": 53,
       "team": "UNLV",
-      "rating": 2.0852609235350035,
-      "common_opponent_rating": 3.2661723041770045,
-      "results_rating": -1.457473218391,
+      "rating": 2.0852609235350044,
+      "common_opponent_rating": 3.266172304177006,
+      "results_rating": -1.4574732183909995,
       "conference": "Mountain West",
       "completed_games": 12,
       "scheduled_games": 0
@@ -566,9 +566,9 @@
     {
       "rank": 54,
       "team": "Illinois",
-      "rating": 1.9658079972226794,
-      "common_opponent_rating": 1.259224060620157,
-      "results_rating": 4.085559807030246,
+      "rating": 1.9658079972226878,
+      "common_opponent_rating": 1.2592240606201694,
+      "results_rating": 4.0855598070302435,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -576,9 +576,9 @@
     {
       "rank": 55,
       "team": "Oklahoma State",
-      "rating": 1.8721009695294326,
-      "common_opponent_rating": 0.8803108548408922,
-      "results_rating": 4.847471313595054,
+      "rating": 1.8721009695294304,
+      "common_opponent_rating": 0.880310854840889,
+      "results_rating": 4.8474713135950545,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -586,9 +586,9 @@
     {
       "rank": 56,
       "team": "Tulsa",
-      "rating": 1.5717879207559355,
-      "common_opponent_rating": 2.1330408803871843,
-      "results_rating": -0.11197095813780994,
+      "rating": 1.5717879207559424,
+      "common_opponent_rating": 2.1330408803871928,
+      "results_rating": -0.11197095813780818,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -596,9 +596,9 @@
     {
       "rank": 57,
       "team": "Arizona State",
-      "rating": 1.5549305891816938,
-      "common_opponent_rating": 2.1134324176627985,
-      "results_rating": -0.12057489626162105,
+      "rating": 1.5549305891816914,
+      "common_opponent_rating": 2.1134324176627954,
+      "results_rating": -0.12057489626162093,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -606,9 +606,9 @@
     {
       "rank": 58,
       "team": "Toledo",
-      "rating": 1.1832651970465002,
-      "common_opponent_rating": 1.9412206857858985,
-      "results_rating": -1.0906012691716944,
+      "rating": 1.1832651970464736,
+      "common_opponent_rating": 1.9412206857858627,
+      "results_rating": -1.0906012691716933,
       "conference": "Mid-American",
       "completed_games": 12,
       "scheduled_games": 0
@@ -616,9 +616,9 @@
     {
       "rank": 59,
       "team": "Florida Atlantic",
-      "rating": 1.0764859560056,
-      "common_opponent_rating": 2.601572158349159,
-      "results_rating": -3.498772651025078,
+      "rating": 1.0764859560055862,
+      "common_opponent_rating": 2.60157215834914,
+      "results_rating": -3.498772651025075,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -626,9 +626,9 @@
     {
       "rank": 60,
       "team": "Louisiana",
-      "rating": 0.6222444659622155,
-      "common_opponent_rating": 1.2766730196675278,
-      "results_rating": -1.341041195153721,
+      "rating": 0.6222444659621851,
+      "common_opponent_rating": 1.2766730196674863,
+      "results_rating": -1.3410411951537184,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -636,9 +636,9 @@
     {
       "rank": 61,
       "team": "Kansas",
-      "rating": 0.5470937057473666,
-      "common_opponent_rating": -0.44675454516688223,
-      "results_rating": 3.5286384584901134,
+      "rating": 0.5470937057473739,
+      "common_opponent_rating": -0.4467545451668724,
+      "results_rating": 3.528638458490113,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -646,9 +646,9 @@
     {
       "rank": 62,
       "team": "Western Michigan",
-      "rating": 0.46816566823394196,
-      "common_opponent_rating": 1.017426736654384,
-      "results_rating": -1.1796175370273845,
+      "rating": 0.46816566823394706,
+      "common_opponent_rating": 1.0174267366543914,
+      "results_rating": -1.1796175370273863,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -656,9 +656,9 @@
     {
       "rank": 63,
       "team": "North Texas",
-      "rating": -0.5340402545335913,
-      "common_opponent_rating": -1.6027683701645565,
-      "results_rating": 2.672144092359305,
+      "rating": -0.5340402545335983,
+      "common_opponent_rating": -1.602768370164566,
+      "results_rating": 2.6721440923593054,
       "conference": "American Athletic",
       "completed_games": 12,
       "scheduled_games": 0
@@ -666,9 +666,9 @@
     {
       "rank": 64,
       "team": "Florida State",
-      "rating": -0.6810790470221052,
-      "common_opponent_rating": -1.3708515648783361,
-      "results_rating": 1.3882385065465876,
+      "rating": -0.6810790470220935,
+      "common_opponent_rating": -1.3708515648783197,
+      "results_rating": 1.3882385065465848,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -676,9 +676,9 @@
     {
       "rank": 65,
       "team": "Vanderbilt",
-      "rating": -0.8664927223615977,
-      "common_opponent_rating": -1.9276221013990553,
-      "results_rating": 2.3168954147507748,
+      "rating": -0.8664927223615919,
+      "common_opponent_rating": -1.9276221013990462,
+      "results_rating": 2.316895414750771,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -686,9 +686,9 @@
     {
       "rank": 66,
       "team": "Arkansas",
-      "rating": -0.9173954356242341,
-      "common_opponent_rating": -1.893115659826516,
-      "results_rating": 2.0097652369826116,
+      "rating": -0.9173954356242271,
+      "common_opponent_rating": -1.893115659826506,
+      "results_rating": 2.0097652369826093,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -696,9 +696,9 @@
     {
       "rank": 67,
       "team": "Miami (OH)",
-      "rating": -1.371783544895716,
-      "common_opponent_rating": 0.3439386952492098,
-      "results_rating": -6.518950265330494,
+      "rating": -1.3717835448957192,
+      "common_opponent_rating": 0.3439386952492048,
+      "results_rating": -6.518950265330491,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -706,9 +706,9 @@
     {
       "rank": 68,
       "team": "Louisiana Tech",
-      "rating": -1.3811586725364855,
-      "common_opponent_rating": -2.0373040854324103,
-      "results_rating": 0.5872775661512887,
+      "rating": -1.3811586725364817,
+      "common_opponent_rating": -2.037304085432406,
+      "results_rating": 0.587277566151291,
       "conference": "Sun Belt",
       "completed_games": 12,
       "scheduled_games": 0
@@ -716,9 +716,9 @@
     {
       "rank": 69,
       "team": "South Florida",
-      "rating": -1.4057597192799867,
-      "common_opponent_rating": -1.2491967417775325,
-      "results_rating": -1.875448651787349,
+      "rating": -1.4057597192799673,
+      "common_opponent_rating": -1.2491967417775072,
+      "results_rating": -1.8754486517873479,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -726,9 +726,9 @@
     {
       "rank": 70,
       "team": "Maryland",
-      "rating": -1.491430604155925,
-      "common_opponent_rating": -0.648072247764969,
-      "results_rating": -4.021505673328794,
+      "rating": -1.4914306041559242,
+      "common_opponent_rating": -0.6480722477649671,
+      "results_rating": -4.021505673328796,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -736,9 +736,9 @@
     {
       "rank": 71,
       "team": "Stanford",
-      "rating": -1.5906848537343392,
-      "common_opponent_rating": -0.08444686486660408,
-      "results_rating": -6.109398820337544,
+      "rating": -1.590684853734343,
+      "common_opponent_rating": -0.0844468648666094,
+      "results_rating": -6.109398820337543,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -746,9 +746,9 @@
     {
       "rank": 72,
       "team": "Iowa State",
-      "rating": -1.8276061244663286,
-      "common_opponent_rating": -3.2957441155656753,
-      "results_rating": 2.576807848831711,
+      "rating": -1.827606124466334,
+      "common_opponent_rating": -3.2957441155656824,
+      "results_rating": 2.5768078488317108,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -756,9 +756,9 @@
     {
       "rank": 73,
       "team": "Colorado",
-      "rating": -1.8631381708166432,
-      "common_opponent_rating": -1.270480916036762,
-      "results_rating": -3.6411099351562863,
+      "rating": -1.863138170816646,
+      "common_opponent_rating": -1.2704809160367663,
+      "results_rating": -3.6411099351562854,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -766,9 +766,9 @@
     {
       "rank": 74,
       "team": "San Diego State",
-      "rating": -2.072960910513242,
-      "common_opponent_rating": -1.2343693224160255,
-      "results_rating": -4.58873567480489,
+      "rating": -2.072960910513252,
+      "common_opponent_rating": -1.2343693224160392,
+      "results_rating": -4.588735674804891,
       "conference": "Pac-12",
       "completed_games": 12,
       "scheduled_games": 0
@@ -776,9 +776,9 @@
     {
       "rank": 75,
       "team": "North Dakota State",
-      "rating": -2.1061776208470957,
-      "common_opponent_rating": -3.3094788735796232,
-      "results_rating": 1.5037261373504875,
+      "rating": -2.1061776208471166,
+      "common_opponent_rating": -3.3094788735796525,
+      "results_rating": 1.503726137350491,
       "conference": "Mountain West",
       "completed_games": 12,
       "scheduled_games": 0
@@ -786,9 +786,9 @@
     {
       "rank": 76,
       "team": "Washington State",
-      "rating": -2.4506700667431423,
-      "common_opponent_rating": -1.965221148556691,
-      "results_rating": -3.9070168213024963,
+      "rating": -2.4506700667431405,
+      "common_opponent_rating": -1.9652211485566886,
+      "results_rating": -3.9070168213024954,
       "conference": "Pac-12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -796,9 +796,9 @@
     {
       "rank": 77,
       "team": "Minnesota",
-      "rating": -2.472921102456879,
-      "common_opponent_rating": -3.1790943554257063,
-      "results_rating": -0.35440134355039643,
+      "rating": -2.472921102456868,
+      "common_opponent_rating": -3.179094355425691,
+      "results_rating": -0.3544013435503974,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -806,9 +806,9 @@
     {
       "rank": 78,
       "team": "West Virginia",
-      "rating": -2.5700720751225363,
-      "common_opponent_rating": -2.669745707076789,
-      "results_rating": -2.271051179259779,
+      "rating": -2.5700720751225243,
+      "common_opponent_rating": -2.669745707076774,
+      "results_rating": -2.271051179259777,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -816,9 +816,9 @@
     {
       "rank": 79,
       "team": "Utah State",
-      "rating": -2.716115908985131,
-      "common_opponent_rating": -2.907205056246153,
-      "results_rating": -2.1428484672020653,
+      "rating": -2.716115908985137,
+      "common_opponent_rating": -2.9072050562461613,
+      "results_rating": -2.1428484672020636,
       "conference": "Pac-12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -826,8 +826,8 @@
     {
       "rank": 80,
       "team": "NC State",
-      "rating": -2.8393796685180748,
-      "common_opponent_rating": -2.8424231569953182,
+      "rating": -2.839379668518094,
+      "common_opponent_rating": -2.8424231569953435,
       "results_rating": -2.830249203086344,
       "conference": "ACC",
       "completed_games": 11,
@@ -836,9 +836,9 @@
     {
       "rank": 81,
       "team": "Virginia Tech",
-      "rating": -2.8472792068151644,
-      "common_opponent_rating": -2.9693667772981573,
-      "results_rating": -2.4810164953661857,
+      "rating": -2.8472792068151533,
+      "common_opponent_rating": -2.9693667772981427,
+      "results_rating": -2.481016495366186,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -846,9 +846,9 @@
     {
       "rank": 82,
       "team": "Cincinnati",
-      "rating": -3.0442028126864265,
-      "common_opponent_rating": -3.283197090589787,
-      "results_rating": -2.3272199789763452,
+      "rating": -3.044202812686436,
+      "common_opponent_rating": -3.2831970905898005,
+      "results_rating": -2.327219978976343,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -856,9 +856,9 @@
     {
       "rank": 83,
       "team": "Mississippi State",
-      "rating": -3.108992026499093,
-      "common_opponent_rating": -4.8312278675249,
-      "results_rating": 2.057715496578328,
+      "rating": -3.1089920264990805,
+      "common_opponent_rating": -4.831227867524882,
+      "results_rating": 2.057715496578325,
       "conference": "SEC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -866,9 +866,9 @@
     {
       "rank": 84,
       "team": "Syracuse",
-      "rating": -3.3496004941098523,
-      "common_opponent_rating": -3.1601823874570223,
-      "results_rating": -3.9178548140683427,
+      "rating": -3.3496004941098447,
+      "common_opponent_rating": -3.1601823874570116,
+      "results_rating": -3.9178548140683436,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -876,9 +876,9 @@
     {
       "rank": 85,
       "team": "Michigan State",
-      "rating": -3.4088184835118924,
+      "rating": -3.4088184835118938,
       "common_opponent_rating": -4.214893275618717,
-      "results_rating": -0.9905941071914185,
+      "results_rating": -0.990594107191423,
       "conference": "Big Ten",
       "completed_games": 12,
       "scheduled_games": 0
@@ -886,9 +886,9 @@
     {
       "rank": 86,
       "team": "Ohio",
-      "rating": -3.580656818738362,
-      "common_opponent_rating": -3.1328549866744724,
-      "results_rating": -4.924062314930031,
+      "rating": -3.58065681873837,
+      "common_opponent_rating": -3.132854986674482,
+      "results_rating": -4.924062314930032,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -896,9 +896,9 @@
     {
       "rank": 87,
       "team": "UCF",
-      "rating": -4.0565910230615,
-      "common_opponent_rating": -4.990680392581373,
-      "results_rating": -1.2543229145018826,
+      "rating": -4.056591023061491,
+      "common_opponent_rating": -4.9906803925813605,
+      "results_rating": -1.2543229145018837,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -906,9 +906,9 @@
     {
       "rank": 88,
       "team": "Buffalo",
-      "rating": -4.28565730882308,
-      "common_opponent_rating": -3.6710866839351812,
-      "results_rating": -6.129369183486775,
+      "rating": -4.285657308823076,
+      "common_opponent_rating": -3.671086683935179,
+      "results_rating": -6.129369183486769,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -916,9 +916,9 @@
     {
       "rank": 89,
       "team": "Delaware",
-      "rating": -4.399451734448587,
-      "common_opponent_rating": -3.4893940589174575,
-      "results_rating": -7.1296247610419785,
+      "rating": -4.3994517344485935,
+      "common_opponent_rating": -3.489394058917466,
+      "results_rating": -7.129624761041974,
       "conference": "Conference USA",
       "completed_games": 11,
       "scheduled_games": 0
@@ -926,9 +926,9 @@
     {
       "rank": 90,
       "team": "Air Force",
-      "rating": -4.512071827654883,
-      "common_opponent_rating": -4.999278348481109,
-      "results_rating": -3.0504522651762045,
+      "rating": -4.512071827654889,
+      "common_opponent_rating": -4.999278348481119,
+      "results_rating": -3.050452265176201,
       "conference": "Mountain West",
       "completed_games": 11,
       "scheduled_games": 0
@@ -936,9 +936,9 @@
     {
       "rank": 91,
       "team": "Kansas State",
-      "rating": -4.594685277500863,
-      "common_opponent_rating": -5.418031447002895,
-      "results_rating": -2.12464676899477,
+      "rating": -4.594685277500853,
+      "common_opponent_rating": -5.418031447002881,
+      "results_rating": -2.1246467689947686,
       "conference": "Big 12",
       "completed_games": 11,
       "scheduled_games": 0
@@ -946,9 +946,9 @@
     {
       "rank": 92,
       "team": "Fresno State",
-      "rating": -4.66954596088323,
-      "common_opponent_rating": -6.011311767393273,
-      "results_rating": -0.6442485413530995,
+      "rating": -4.66954596088322,
+      "common_opponent_rating": -6.011311767393262,
+      "results_rating": -0.6442485413530982,
       "conference": "Pac-12",
       "completed_games": 12,
       "scheduled_games": 0
@@ -956,9 +956,9 @@
     {
       "rank": 93,
       "team": "Georgia Tech",
-      "rating": -4.7126513098267875,
-      "common_opponent_rating": -4.2786106196627705,
-      "results_rating": -6.014773380318841,
+      "rating": -4.712651309826799,
+      "common_opponent_rating": -4.278610619662785,
+      "results_rating": -6.014773380318844,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -966,9 +966,9 @@
     {
       "rank": 94,
       "team": "Pittsburgh",
-      "rating": -5.464338545235993,
-      "common_opponent_rating": -7.233814710905595,
-      "results_rating": -0.15591004822718788,
+      "rating": -5.464338545236001,
+      "common_opponent_rating": -7.233814710905605,
+      "results_rating": -0.1559100482271872,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -976,8 +976,8 @@
     {
       "rank": 95,
       "team": "South Alabama",
-      "rating": -5.484549023338976,
-      "common_opponent_rating": -5.1758242428190435,
+      "rating": -5.484549023338984,
+      "common_opponent_rating": -5.175824242819054,
       "results_rating": -6.410723364898775,
       "conference": "Sun Belt",
       "completed_games": 11,
@@ -986,9 +986,9 @@
     {
       "rank": 96,
       "team": "UAB",
-      "rating": -5.741817382287255,
-      "common_opponent_rating": -5.1275932330063085,
-      "results_rating": -7.584489830130095,
+      "rating": -5.741817382287245,
+      "common_opponent_rating": -5.127593233006296,
+      "results_rating": -7.584489830130092,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -996,9 +996,9 @@
     {
       "rank": 97,
       "team": "Wyoming",
-      "rating": -6.064610839710296,
-      "common_opponent_rating": -5.229586427218074,
-      "results_rating": -8.569684077186963,
+      "rating": -6.064610839710289,
+      "common_opponent_rating": -5.229586427218064,
+      "results_rating": -8.569684077186961,
       "conference": "Mountain West",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1006,9 +1006,9 @@
     {
       "rank": 98,
       "team": "Central Michigan",
-      "rating": -6.066004230008838,
-      "common_opponent_rating": -5.440322364787756,
-      "results_rating": -7.943049825672082,
+      "rating": -6.066004230008835,
+      "common_opponent_rating": -5.440322364787753,
+      "results_rating": -7.9430498256720785,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1016,9 +1016,9 @@
     {
       "rank": 99,
       "team": "Tulane",
-      "rating": -6.1298128220085655,
-      "common_opponent_rating": -5.9609915656258385,
-      "results_rating": -6.636276591156749,
+      "rating": -6.129812822008573,
+      "common_opponent_rating": -5.960991565625849,
+      "results_rating": -6.636276591156745,
       "conference": "American Athletic",
       "completed_games": 12,
       "scheduled_games": 0
@@ -1026,9 +1026,9 @@
     {
       "rank": 100,
       "team": "Kennesaw State",
-      "rating": -6.657579876326569,
-      "common_opponent_rating": -6.598143785309711,
-      "results_rating": -6.8358881493771415,
+      "rating": -6.657579876326578,
+      "common_opponent_rating": -6.598143785309724,
+      "results_rating": -6.835888149377138,
       "conference": "Conference USA",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1036,9 +1036,9 @@
     {
       "rank": 101,
       "team": "East Carolina",
-      "rating": -6.809464826844192,
-      "common_opponent_rating": -6.6722636696438995,
-      "results_rating": -7.221068298445072,
+      "rating": -6.809464826844204,
+      "common_opponent_rating": -6.6722636696439155,
+      "results_rating": -7.221068298445068,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1046,8 +1046,8 @@
     {
       "rank": 102,
       "team": "Western Kentucky",
-      "rating": -7.0797078884048705,
-      "common_opponent_rating": -5.654150497293564,
+      "rating": -7.079707888404879,
+      "common_opponent_rating": -5.654150497293577,
       "results_rating": -11.356380061738788,
       "conference": "Conference USA",
       "completed_games": 11,
@@ -1056,8 +1056,8 @@
     {
       "rank": 103,
       "team": "Boston College",
-      "rating": -7.4409681897552415,
-      "common_opponent_rating": -8.1931877952378,
+      "rating": -7.440968189755236,
+      "common_opponent_rating": -8.193187795237792,
       "results_rating": -5.184309373307567,
       "conference": "ACC",
       "completed_games": 11,
@@ -1066,9 +1066,9 @@
     {
       "rank": 104,
       "team": "Purdue",
-      "rating": -7.579503655991292,
-      "common_opponent_rating": -9.119827030985427,
-      "results_rating": -2.958533531008889,
+      "rating": -7.579503655991281,
+      "common_opponent_rating": -9.11982703098541,
+      "results_rating": -2.9585335310088916,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1076,9 +1076,9 @@
     {
       "rank": 105,
       "team": "Marshall",
-      "rating": -7.665249638371202,
-      "common_opponent_rating": -7.0761661907702385,
-      "results_rating": -9.432499981174091,
+      "rating": -7.665249638371207,
+      "common_opponent_rating": -7.076166190770246,
+      "results_rating": -9.43249998117409,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1086,9 +1086,9 @@
     {
       "rank": 106,
       "team": "California",
-      "rating": -7.96777038603751,
-      "common_opponent_rating": -7.760781560658481,
-      "results_rating": -8.588736862174596,
+      "rating": -7.967770386037516,
+      "common_opponent_rating": -7.760781560658488,
+      "results_rating": -8.588736862174597,
       "conference": "ACC",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1096,9 +1096,9 @@
     {
       "rank": 107,
       "team": "App State",
-      "rating": -8.048309864813108,
-      "common_opponent_rating": -7.809039046875415,
-      "results_rating": -8.766122318626186,
+      "rating": -8.048309864813103,
+      "common_opponent_rating": -7.809039046875409,
+      "results_rating": -8.766122318626183,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1106,9 +1106,9 @@
     {
       "rank": 108,
       "team": "Georgia State",
-      "rating": -8.414004286965882,
-      "common_opponent_rating": -9.094426506383797,
-      "results_rating": -6.372737628712138,
+      "rating": -8.414004286965874,
+      "common_opponent_rating": -9.094426506383787,
+      "results_rating": -6.372737628712136,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1116,8 +1116,8 @@
     {
       "rank": 109,
       "team": "Hawai'i",
-      "rating": -8.667327889094237,
-      "common_opponent_rating": -8.417694501342899,
+      "rating": -8.667327889094219,
+      "common_opponent_rating": -8.417694501342876,
       "results_rating": -9.41622805234825,
       "conference": "Mountain West",
       "completed_games": 12,
@@ -1126,9 +1126,9 @@
     {
       "rank": 110,
       "team": "Rutgers",
-      "rating": -8.813460798559772,
-      "common_opponent_rating": -9.727735770305245,
-      "results_rating": -6.070635883323357,
+      "rating": -8.81346079855977,
+      "common_opponent_rating": -9.727735770305241,
+      "results_rating": -6.070635883323358,
       "conference": "Big Ten",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1136,9 +1136,9 @@
     {
       "rank": 111,
       "team": "Nevada",
-      "rating": -9.059904781441707,
-      "common_opponent_rating": -9.873974717412924,
-      "results_rating": -6.617694973528059,
+      "rating": -9.059904781441714,
+      "common_opponent_rating": -9.873974717412933,
+      "results_rating": -6.6176949735280575,
       "conference": "Mountain West",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1146,9 +1146,9 @@
     {
       "rank": 112,
       "team": "Florida International",
-      "rating": -9.438280259967675,
-      "common_opponent_rating": -9.978619928215185,
-      "results_rating": -7.817261255225143,
+      "rating": -9.438280259967684,
+      "common_opponent_rating": -9.978619928215197,
+      "results_rating": -7.81726125522514,
       "conference": "Conference USA",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1156,9 +1156,9 @@
     {
       "rank": 113,
       "team": "Southern Miss",
-      "rating": -9.691554238843063,
-      "common_opponent_rating": -8.54502774742747,
-      "results_rating": -13.131133713089838,
+      "rating": -9.691554238843068,
+      "common_opponent_rating": -8.54502774742748,
+      "results_rating": -13.131133713089833,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1167,7 +1167,7 @@
       "rank": 114,
       "team": "Arkansas State",
       "rating": -10.330773465843212,
-      "common_opponent_rating": -10.334038957702035,
+      "common_opponent_rating": -10.334038957702036,
       "results_rating": -10.32097699026674,
       "conference": "Sun Belt",
       "completed_games": 11,
@@ -1176,9 +1176,9 @@
     {
       "rank": 115,
       "team": "Middle Tennessee",
-      "rating": -10.382774573313842,
-      "common_opponent_rating": -10.344398120276319,
-      "results_rating": -10.49790393242641,
+      "rating": -10.38277457331386,
+      "common_opponent_rating": -10.344398120276344,
+      "results_rating": -10.497903932426409,
       "conference": "Conference USA",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1186,9 +1186,9 @@
     {
       "rank": 116,
       "team": "Navy",
-      "rating": -10.562669595759441,
-      "common_opponent_rating": -12.38619392348464,
-      "results_rating": -5.092096612583847,
+      "rating": -10.562669595759438,
+      "common_opponent_rating": -12.386193923484637,
+      "results_rating": -5.092096612583845,
       "conference": "American Athletic",
       "completed_games": 10,
       "scheduled_games": 1
@@ -1196,9 +1196,9 @@
     {
       "rank": 117,
       "team": "Army",
-      "rating": -10.993155853490407,
-      "common_opponent_rating": -13.040508051027498,
-      "results_rating": -4.851099260879136,
+      "rating": -10.99315585349041,
+      "common_opponent_rating": -13.040508051027503,
+      "results_rating": -4.8510992608791295,
       "conference": "American Athletic",
       "completed_games": 10,
       "scheduled_games": 1
@@ -1206,9 +1206,9 @@
     {
       "rank": 118,
       "team": "San Jos\u00e9 State",
-      "rating": -12.283447003436795,
-      "common_opponent_rating": -13.041505959056144,
-      "results_rating": -10.009270136578753,
+      "rating": -12.283447003436784,
+      "common_opponent_rating": -13.041505959056128,
+      "results_rating": -10.00927013657875,
       "conference": "Mountain West",
       "completed_games": 12,
       "scheduled_games": 0
@@ -1216,9 +1216,9 @@
     {
       "rank": 119,
       "team": "Temple",
-      "rating": -12.306080181706209,
-      "common_opponent_rating": -12.96805760804208,
-      "results_rating": -10.320147902698594,
+      "rating": -12.306080181706218,
+      "common_opponent_rating": -12.96805760804209,
+      "results_rating": -10.320147902698597,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1226,8 +1226,8 @@
     {
       "rank": 120,
       "team": "Missouri State",
-      "rating": -12.378160590243453,
-      "common_opponent_rating": -12.302417143233917,
+      "rating": -12.37816059024344,
+      "common_opponent_rating": -12.302417143233898,
       "results_rating": -12.605390931272062,
       "conference": "Conference USA",
       "completed_games": 11,
@@ -1236,8 +1236,8 @@
     {
       "rank": 121,
       "team": "Old Dominion",
-      "rating": -12.95794708669234,
-      "common_opponent_rating": -13.321755808998104,
+      "rating": -12.957947086692343,
+      "common_opponent_rating": -13.321755808998107,
       "results_rating": -11.866520919775047,
       "conference": "Sun Belt",
       "completed_games": 11,
@@ -1246,9 +1246,9 @@
     {
       "rank": 122,
       "team": "Rice",
-      "rating": -13.058853494773064,
-      "common_opponent_rating": -12.821851309255983,
-      "results_rating": -13.769860051324306,
+      "rating": -13.05885349477305,
+      "common_opponent_rating": -12.821851309255964,
+      "results_rating": -13.769860051324308,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1256,8 +1256,8 @@
     {
       "rank": 123,
       "team": "Eastern Michigan",
-      "rating": -13.325350599387875,
-      "common_opponent_rating": -13.325761491427906,
+      "rating": -13.32535059938786,
+      "common_opponent_rating": -13.325761491427889,
       "results_rating": -13.324117923267776,
       "conference": "Mid-American",
       "completed_games": 11,
@@ -1266,9 +1266,9 @@
     {
       "rank": 124,
       "team": "Coastal Carolina",
-      "rating": -14.043915313831327,
-      "common_opponent_rating": -14.859325081577223,
-      "results_rating": -11.59768601059364,
+      "rating": -14.043915313831336,
+      "common_opponent_rating": -14.859325081577238,
+      "results_rating": -11.597686010593634,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1276,9 +1276,9 @@
     {
       "rank": 125,
       "team": "Troy",
-      "rating": -15.16483506312006,
-      "common_opponent_rating": -16.29743100088997,
-      "results_rating": -11.767047249810338,
+      "rating": -15.16483506312004,
+      "common_opponent_rating": -16.297431000889944,
+      "results_rating": -11.767047249810336,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1286,9 +1286,9 @@
     {
       "rank": 126,
       "team": "Bowling Green",
-      "rating": -15.859962048308642,
-      "common_opponent_rating": -15.994201111759297,
-      "results_rating": -15.457244857956672,
+      "rating": -15.859962048308631,
+      "common_opponent_rating": -15.994201111759285,
+      "results_rating": -15.45724485795667,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1296,8 +1296,8 @@
     {
       "rank": 127,
       "team": "Colorado State",
-      "rating": -15.905506461984237,
-      "common_opponent_rating": -16.089574751237578,
+      "rating": -15.905506461984233,
+      "common_opponent_rating": -16.089574751237574,
       "results_rating": -15.353301594224215,
       "conference": "Pac-12",
       "completed_games": 11,
@@ -1306,9 +1306,9 @@
     {
       "rank": 128,
       "team": "Ball State",
-      "rating": -16.12925667962432,
-      "common_opponent_rating": -15.69640247167295,
-      "results_rating": -17.427819303478433,
+      "rating": -16.129256679624305,
+      "common_opponent_rating": -15.696402471672931,
+      "results_rating": -17.42781930347843,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1326,9 +1326,9 @@
     {
       "rank": 130,
       "team": "UL Monroe",
-      "rating": -16.6560078560519,
-      "common_opponent_rating": -16.04598167368025,
-      "results_rating": -18.48608640316686,
+      "rating": -16.656007856051893,
+      "common_opponent_rating": -16.04598167368024,
+      "results_rating": -18.48608640316685,
       "conference": "Sun Belt",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1338,7 +1338,7 @@
       "team": "Charlotte",
       "rating": -17.53127882635004,
       "common_opponent_rating": -17.29815082187067,
-      "results_rating": -18.230662839788152,
+      "results_rating": -18.230662839788142,
       "conference": "American Athletic",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1346,9 +1346,9 @@
     {
       "rank": 132,
       "team": "Sacramento State",
-      "rating": -17.826572988685182,
-      "common_opponent_rating": -16.80305078507222,
-      "results_rating": -20.89713959952407,
+      "rating": -17.826572988685175,
+      "common_opponent_rating": -16.803050785072212,
+      "results_rating": -20.897139599524067,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1356,9 +1356,9 @@
     {
       "rank": 133,
       "team": "Northern Illinois",
-      "rating": -18.260908297810218,
-      "common_opponent_rating": -18.346280086784894,
-      "results_rating": -18.004792930886193,
+      "rating": -18.26090829781021,
+      "common_opponent_rating": -18.346280086784883,
+      "results_rating": -18.004792930886197,
       "conference": "Mountain West",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1367,8 +1367,8 @@
       "rank": 134,
       "team": "Massachusetts",
       "rating": -18.396616503399972,
-      "common_opponent_rating": -19.368879139108245,
-      "results_rating": -15.479828596275151,
+      "common_opponent_rating": -19.368879139108248,
+      "results_rating": -15.479828596275146,
       "conference": "Mid-American",
       "completed_games": 10,
       "scheduled_games": 0
@@ -1376,9 +1376,9 @@
     {
       "rank": 135,
       "team": "Kent State",
-      "rating": -18.940796152317873,
-      "common_opponent_rating": -18.726959938253636,
-      "results_rating": -19.58230479451058,
+      "rating": -18.940796152317866,
+      "common_opponent_rating": -18.726959938253625,
+      "results_rating": -19.582304794510588,
       "conference": "Mid-American",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1386,9 +1386,9 @@
     {
       "rank": 136,
       "team": "New Mexico State",
-      "rating": -19.567771719423728,
-      "common_opponent_rating": -20.882913128729502,
-      "results_rating": -15.6223474915064,
+      "rating": -19.567771719423718,
+      "common_opponent_rating": -20.88291312872949,
+      "results_rating": -15.622347491506394,
       "conference": "Conference USA",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1396,9 +1396,9 @@
     {
       "rank": 137,
       "team": "Sam Houston",
-      "rating": -20.495359389911375,
-      "common_opponent_rating": -20.900349127118492,
-      "results_rating": -19.280390178290016,
+      "rating": -20.49535938991138,
+      "common_opponent_rating": -20.900349127118503,
+      "results_rating": -19.280390178290013,
       "conference": "Conference USA",
       "completed_games": 11,
       "scheduled_games": 0
@@ -1408,7 +1408,7 @@
       "team": "UTEP",
       "rating": -24.94625207703369,
       "common_opponent_rating": -25.10495560961287,
-      "results_rating": -24.47014147929616,
+      "results_rating": -24.470141479296153,
       "conference": "Mountain West",
       "completed_games": 11,
       "scheduled_games": 0
