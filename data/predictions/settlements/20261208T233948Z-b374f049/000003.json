@@ -1,0 +1,14 @@
+{
+  "run_id": "20261208T233948Z-b374f049",
+  "revision": 3,
+  "scored_at": "2026-12-16T06:02:54.384007+00:00",
+  "source": "nflverse schedules",
+  "results": [
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "status": "final",
+      "actual_home_margin": 18.0,
+      "actual_total": 36.0
+    }
+  ]
+}
