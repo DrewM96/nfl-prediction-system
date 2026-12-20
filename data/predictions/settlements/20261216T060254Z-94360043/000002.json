@@ -1,0 +1,14 @@
+{
+  "run_id": "20261216T060254Z-94360043",
+  "revision": 2,
+  "scored_at": "2026-12-20T06:29:53.954416+00:00",
+  "source": "nflverse schedules",
+  "results": [
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "status": "final",
+      "actual_home_margin": -8.0,
+      "actual_total": 42.0
+    }
+  ]
+}
