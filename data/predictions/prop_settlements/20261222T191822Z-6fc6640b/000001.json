@@ -1,0 +1,356 @@
+{
+  "run_id": "20261222T191822Z-6fc6640b",
+  "revision": 1,
+  "scored_at": "2026-12-25T18:54:48.488194+00:00",
+  "source": "nflverse weekly player stats",
+  "results": [
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036313:passing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038400:passing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 119.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039163:passing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 114.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0040654:passing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034351:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036313:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036554:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 5.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036912:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036980:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": -2.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0037132:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038400:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 5.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038519:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038555:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 69.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038618:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038705:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 54.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039163:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 15.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039359:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039849:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0040583:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 68.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0040867:rushing_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034278:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034351:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 39.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034383:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034981:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 16.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036554:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 8.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036556:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036912:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 44.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036980:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0037132:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038519:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038555:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": -12.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038618:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 5.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038705:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 8.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039163:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039359:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039849:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 66.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0040583:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 11.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0040867:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 34.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0041483:receiving_yards",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034278:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034351:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 3.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034383:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0034981:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 1.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036554:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 3.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036556:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036912:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 3.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0036980:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0037132:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038519:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038555:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 2.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038618:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 3.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0038705:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 1.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039163:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039359:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0039849:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 6.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0040583:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 2.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0040867:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 4.0,
+      "status": "final"
+    },
+    {
+      "prop_id": "2026_16_HOU_PHI:00-0041483:receptions",
+      "game_id": "2026_16_HOU_PHI",
+      "actual": 0.0,
+      "status": "final"
+    }
+  ]
+}
