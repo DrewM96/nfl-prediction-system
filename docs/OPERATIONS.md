@@ -10,6 +10,14 @@
 6. Start Streamlit and verify This Week, Custom Game, all four prop paths, Results, and Model Card. On Results, confirm one version per game, explicit pending/final counts, and the smaller matched-market sample where applicable.
 7. Merge/deploy only after the automated artifact pull request is reviewed.
 
+The `Weekly model update` workflow runs Tuesday at 12:00 UTC and again Saturday at 08:30 UTC. The
+Saturday run follows the daily nflverse injury refresh, so final designations for Sunday games let
+the research-only QB shadow be graded. It appends a new immutable batch for games not yet kicked
+off, and Results then selects that batch and its market line over Tuesday's for those games.
+Thursday games keep the Tuesday forecast. Late Saturday runs can miss Saturday games, and Monday
+designations may still be incomplete. The run warns when any game lacks usable QB injury context;
+the published forecast still does not use injuries.
+
 ## Automatic final-game results
 
 The `Football game results` workflow runs hourly at minute 17, with independent NFL and CFB

@@ -4,6 +4,9 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "0 12 * * 2"
+    # Saturday, after the ~07:00 UTC nflverse refresh carries final injury designations.
+    # Early start leaves room for GitHub schedule delays before Sunday kickoffs.
+    - cron: "30 8 * * 6"
 
 permissions:
   contents: write
@@ -31,6 +34,18 @@ jobs:
           GRIDLINE_MARKET_PROVIDER: owls
           OWLS_INSIGHT_API_KEY: ${{ secrets.OWLS_INSIGHT_API_KEY }}
         run: python weekly_nfl_update.py
+      - name: Report QB shadow injury coverage
+        run: |
+          python - <<'PY'
+          import json
+
+          run_id = json.load(open("update_log.json"))["ledger_run"]
+          batch = json.load(open(f"data/predictions/{run_id}.json"))
+          shadows = [game["qb_shadow"] for game in batch["predictions"]]
+          eligible = sum(shadow["eligible"] for shadow in shadows)
+          message = f"QB shadow eligible for {eligible}/{len(shadows)} games"
+          print(message if eligible == len(shadows) else f"::warning::{message}")
+          PY
       - run: python -m pytest -q
       - name: Publish validated NFL artifacts
         env:
