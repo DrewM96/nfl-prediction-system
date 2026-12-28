@@ -1,0 +1,26 @@
+{
+  "run_id": "20261222T191822Z-6fc6640b",
+  "revision": 6,
+  "scored_at": "2026-12-28T11:43:04.177129+00:00",
+  "source": "nflverse schedules",
+  "results": [
+    {
+      "game_id": "2026_16_TEN_LV",
+      "status": "final",
+      "actual_home_margin": 6.0,
+      "actual_total": 26.0
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "status": "final",
+      "actual_home_margin": 11.0,
+      "actual_total": 29.0
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "status": "final",
+      "actual_home_margin": -6.0,
+      "actual_total": 54.0
+    }
+  ]
+}
